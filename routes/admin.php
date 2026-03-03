@@ -17,3 +17,7 @@ Route::resource('patients',\App\Http\Controllers\Admin\PatientController::class)
 
 //gestion de doctores
 Route::resource('doctors',\App\Http\Controllers\Admin\DoctorController::class)->only(['index','edit','update','destroy']);
+
+//gestion de soporte — permite ver la lista, crear y guardar tickets
+Route::resource('soporte',\App\Http\Controllers\Admin\SoporteController::class)->only(['index','create','store']);
+
