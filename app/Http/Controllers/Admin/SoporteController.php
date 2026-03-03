@@ -10,7 +10,7 @@ use Illuminate\Support\Facades\Auth;
 class SoporteController extends Controller
 {
     /**
-     * Muestra la lista de tickets de soporte.
+     * Show the ticket list.
      */
     public function index()
     {
